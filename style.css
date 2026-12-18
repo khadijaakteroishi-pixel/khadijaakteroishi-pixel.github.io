@@ -506,6 +506,29 @@ body {
     letter-spacing: 1.5px;
 }
 
+/* Custom Icon-Logo Box for GreenEdge */
+.greenedge-logo-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    background: linear-gradient(135deg, #14532d, #16a34a);
+    color: #ffffff;
+    border: none;
+    box-shadow: 0 6px 16px rgba(22, 163, 74, 0.22);
+}
+
+.greenedge-logo-box i {
+    font-size: 26px;
+}
+
+.greenedge-logo-box span {
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
 .project-emoji {
     font-size: 28px;
     margin-bottom: 10px;
@@ -534,6 +557,11 @@ body {
 .badge-pki {
     color: #065f46;
     background: #d1fae5;
+}
+
+.badge-greenedge {
+    color: #166534;
+    background: #dcfce7;
 }
 
 .project-body h3 {
@@ -633,162 +661,6 @@ body {
     margin-bottom: 14px;
 }
 
-/* =========================
-   CONTACT
-========================= */
-
-#contact {
-    background: var(--blue-light);
-}
-
-.contact-grid {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 20px;
-}
-
-.contact-card {
-    background: var(--white);
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    padding: 28px 34px;
-    min-width: 240px;
-    text-align: center;
-    text-decoration: none;
-    color: var(--heading);
-    box-shadow: var(--shadow);
-    transition: 0.25s ease;
-}
-
-.contact-card:hover {
-    transform: translateY(-4px);
-    border-color: #a9c3e1;
-}
-
-.contact-card i {
-    font-size: 26px;
-    color: var(--blue);
-    margin-bottom: 10px;
-}
-
-.contact-card h4 {
-    margin-bottom: 4px;
-}
-
-.contact-card p {
-    color: var(--muted);
-    font-size: 14px;
-}
-
-/* =========================
-   FOOTER
-========================= */
-
-.footer {
-    padding: 25px;
-    text-align: center;
-    background: var(--blue-dark);
-    color: #eaf1fa;
-    font-size: 13px;
-}
-
-/* =========================
-   RESPONSIVE
-========================= */
-
-@media (max-width: 860px) {
-    .hero-grid,
-    .about-layout {
-        grid-template-columns: 1fr;
-        text-align: center;
-    }
-
-    .hero-description {
-        margin-left: auto;
-        margin-right: auto;
-    }
-
-    .hero-buttons {
-        justify-content: center;
-    }
-
-    .hero-image-wrapper {
-        order: -1;
-    }
-
-    .hero-avatar {
-        width: 210px;
-        height: 210px;
-    }
-
-    .projects-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .highlight-card {
-        flex-direction: column;
-        align-items: center;
-        text-align: center;
-    }
-}
-
-@media (max-width: 650px) {
-    .navbar {
-        flex-direction: column;
-        gap: 12px;
-    }
-
-    .nav-links {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 14px;
-    }
-
-    .hero {
-        padding: 58px 0;
-    }
-
-    .section {
-        padding: 58px 0;
-    }
-
-    .section-heading h2 {
-        font-size: 28px;
-    }
-
-    .about-text,
-    .highlight-card {
-        padding: 24px;
-    }
-}
-/* Custom Icon-Logo Box for GreenEdge */
-.greenedge-logo-box {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 3px;
-    background: linear-gradient(135deg, #14532d, #16a34a);
-    color: #ffffff;
-    border: none;
-    box-shadow: 0 6px 16px rgba(22, 163, 74, 0.22);
-}
-
-.greenedge-logo-box i {
-    font-size: 26px;
-}
-
-.greenedge-logo-box span {
-    font-size: 10px;
-    font-weight: 800;
-    letter-spacing: 1px;
-}
-
-.badge-greenedge {
-    color: #166534;
-    background: #dcfce7;
-}
 /* =========================
    DARK PROFESSIONAL CONTACT & FOOTER
 ========================= */
@@ -906,4 +778,74 @@ body {
     font-size: 13px;
     padding: 20px 0;
     text-align: center;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 860px) {
+    .hero-grid,
+    .about-layout {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-image-wrapper {
+        order: -1;
+    }
+
+    .hero-avatar {
+        width: 210px;
+        height: 210px;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .highlight-card {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+}
+
+@media (max-width: 650px) {
+    .navbar {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .hero {
+        padding: 58px 0;
+    }
+
+    .section {
+        padding: 58px 0;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .about-text,
+    .highlight-card {
+        padding: 24px;
+    }
 }
