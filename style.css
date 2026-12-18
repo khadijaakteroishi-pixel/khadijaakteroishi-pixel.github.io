@@ -117,7 +117,10 @@ section[id] {
 ========================= */
 
 .hero {
-    padding: 82px 0 76px;
+    min-height: calc(100vh - 72px);
+    display: flex;
+    align-items: center;
+    padding: 60px 0;
     background: linear-gradient(135deg, #0f2b4a 0%, #173a64 55%, #1e4d82 100%);
     border-bottom: 1px solid rgba(255, 255, 255, 0.12);
 }
@@ -674,6 +677,109 @@ section[id] {
 }
 
 /* =========================
+   PREMIUM RESEARCH / FOCUS AREAS
+========================= */
+
+.focus-section {
+    background: linear-gradient(180deg, #f8fbff 0%, #eef4fc 100%);
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+.focus-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+}
+
+.focus-card {
+    --accent: #2563eb;
+    --accent-bg: #eff6ff;
+    background: #ffffff;
+    border: 1px solid #dbe6f3;
+    border-top: 4px solid var(--accent);
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(15, 43, 74, 0.06);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+}
+
+.focus-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 38px rgba(15, 43, 74, 0.12);
+    border-color: var(--accent);
+}
+
+.focus-card.card-blue   { --accent: #2563eb; --accent-bg: #e8f1ff; }
+.focus-card.card-purple { --accent: #6d28d9; --accent-bg: #f1ebff; }
+.focus-card.card-teal   { --accent: #0f766e; --accent-bg: #e6f7f5; }
+.focus-card.card-green  { --accent: #15803d; --accent-bg: #e8f8ee; }
+
+.focus-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.focus-icon {
+    width: 62px;
+    height: 62px;
+    border-radius: 16px;
+    background: var(--accent-bg);
+    color: var(--accent);
+    font-size: 27px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.28s ease, background 0.28s ease, color 0.28s ease;
+}
+
+.focus-card:hover .focus-icon {
+    background: var(--accent);
+    color: #ffffff;
+    transform: scale(1.06);
+}
+
+.focus-num {
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: #94a3b8;
+    background: #f1f5f9;
+    padding: 4px 10px;
+    border-radius: 999px;
+}
+
+.focus-card h3 {
+    color: var(--heading);
+    font-size: 21px;
+    font-weight: 750;
+    margin-bottom: 10px;
+}
+
+.focus-card p {
+    color: var(--text);
+    font-size: 14.5px;
+    line-height: 1.75;
+    margin-bottom: 20px;
+}
+
+.focus-card .tech-list {
+    margin-top: auto;
+    margin-bottom: 0;
+}
+
+.focus-card .tech-list span {
+    background: var(--accent-bg);
+    color: var(--accent);
+    border: 1px solid rgba(15, 43, 74, 0.06);
+    font-weight: 650;
+}
+
+/* =========================
    DARK PROFESSIONAL CONTACT & FOOTER
 ========================= */
 
@@ -690,175 +796,4 @@ section[id] {
 
 .contact-subtitle {
     font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 3px;
-    color: #93b4d8;
-    margin-bottom: 10px;
-}
-
-.contact-title {
-    font-family: Georgia, "Times New Roman", serif;
-    font-size: clamp(32px, 4vw, 46px);
-    font-weight: 700;
-    color: #ffffff;
-    margin-bottom: 14px;
-}
-
-.contact-lead {
-    max-width: 560px;
-    margin: 0 auto 42px;
-    font-size: 15px;
-    color: #cbd9ea;
-}
-
-.contact-cards {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 20px;
-    margin-bottom: 38px;
-}
-
-.contact-box {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    min-width: 250px;
-    padding: 26px 30px;
-    background: rgba(255, 255, 255, 0.08);
-    border: 1px solid rgba(255, 255, 255, 0.18);
-    border-radius: 12px;
-    text-decoration: none;
-    color: #ffffff;
-    transition: 0.25s ease;
-}
-
-.contact-box:hover {
-    background: rgba(255, 255, 255, 0.15);
-    border-color: rgba(255, 255, 255, 0.38);
-    transform: translateY(-4px);
-}
-
-.contact-box i {
-    font-size: 22px;
-    color: #ffffff;
-    margin-bottom: 10px;
-}
-
-.contact-label {
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 1.5px;
-    color: #93b4d8;
-    margin-bottom: 4px;
-}
-
-.contact-value {
-    font-size: 14px;
-    font-weight: 600;
-    color: #ffffff;
-}
-
-.social-row {
-    display: flex;
-    justify-content: center;
-    gap: 16px;
-}
-
-.social-row a {
-    width: 46px;
-    height: 46px;
-    border-radius: 50%;
-    border: 1px solid rgba(255, 255, 255, 0.28);
-    background: rgba(255, 255, 255, 0.06);
-    color: #ffffff;
-    font-size: 17px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-decoration: none;
-    transition: 0.25s ease;
-}
-
-.social-row a:hover {
-    background: #ffffff;
-    color: #103258;
-    transform: translateY(-3px);
-}
-
-.footer {
-    background: #0b2440;
-    border-top: 1px solid rgba(255, 255, 255, 0.1);
-    color: #a9c0da;
-    font-size: 13px;
-    padding: 20px 0;
-    text-align: center;
-}
-
-/* =========================
-   RESPONSIVE
-========================= */
-
-@media (max-width: 860px) {
-    .hero-grid,
-    .about-layout {
-        grid-template-columns: 1fr;
-        text-align: center;
-    }
-
-    .hero-description {
-        margin-left: auto;
-        margin-right: auto;
-    }
-
-    .hero-buttons {
-        justify-content: center;
-    }
-
-    .hero-image-wrapper {
-        order: -1;
-    }
-
-    .hero-avatar {
-        width: 210px;
-        height: 210px;
-    }
-
-    .projects-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .highlight-card {
-        flex-direction: column;
-        align-items: center;
-        text-align: center;
-    }
-}
-
-@media (max-width: 650px) {
-    .navbar {
-        flex-direction: column;
-        gap: 12px;
-    }
-
-    .nav-links {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 14px;
-    }
-
-    .hero,
-    .section {
-        padding: 58px 0;
-    }
-
-    .section-heading h2 {
-        font-size: 28px;
-    }
-
-    .about-text,
-    .highlight-card {
-        padding: 24px;
-    }
-}
+    font-weight
