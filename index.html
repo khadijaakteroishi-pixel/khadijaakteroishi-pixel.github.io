@@ -1,212 +1,458 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Khadija Akter Oishi | Data Science Portfolio</title>
+    <meta name="description" content="Khadija Akter Oishi - Data Science, AI and Machine Learning Portfolio">
+    <title>Khadija Akter Oishi – Portfolio</title>
+
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
 
-<header>
-    <nav class="navbar">
-        <a href="#home" class="logo">Oishi.</a>
+<header class="header">
+    <nav class="navbar container">
+        <a href="#home" class="logo">Oishi<span>.</span></a>
+
         <div class="nav-links">
-            <a href="#home">Home</a>
             <a href="#about">About</a>
             <a href="#skills">Skills</a>
             <a href="#projects">Projects</a>
             <a href="#research">Research</a>
-            <a href="#contact">Contact</a>
+            <a href="#education">Education</a>
+            <a href="#contact" class="nav-cta">Hire Me</a>
         </div>
     </nav>
 </header>
 
-<section id="home" class="hero">
-    <div class="hero-content">
-        <p class="intro">HELLO, I'M</p>
-        <h1>Khadija Akter Oishi</h1>
-        <h2>Aspiring Data Scientist</h2>
-        <p class="hero-description">
-            Machine Learning Enthusiast | Deep Learning Researcher
-            <br>
-            I build intelligent solutions using Machine Learning,
-            Deep Learning and Computer Vision.
-        </p>
-        <a href="#projects" class="btn">Explore My Work</a>
-    </div>
-</section>
+<main>
 
-<section id="about" class="section">
-    <h2>About Me</h2>
-    
-<section id="about" class="section">
-    <h2>About Me</h2>
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <p class="hero-greeting">👋 Hello, I'm</p>
+                <h1>Khadija Akter Oishi</h1>
+                <p class="hero-role">Aspiring Data Scientist &nbsp;|&nbsp; AI &amp; Deep Learning Researcher</p>
+                <p class="hero-description">
+                    CSE student at East West University, Dhaka — building intelligent solutions through
+                    Machine Learning, Deep Learning, Computer Vision, and modern web technologies.
+                </p>
 
-    <div class="about-content">
-        <p>
-            I am a Computer Science and Engineering student
-            at East West University, Bangladesh, with a strong
-            interest in Data Science, Artificial Intelligence,
-            and Machine Learning.
-        </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Projects</a>
+                    <a href="#contact" class="btn btn-outline">Get In Touch</a>
+                </div>
+            </div>
 
-        <p>
-            My work focuses on developing intelligent solutions
-            using Machine Learning, Deep Learning, and Computer
-            Vision. I have experience working on image
-            classification, medical image analysis, and
-            research-oriented projects.
-        </p>
-
-        <p>
-            I am passionate about exploring new technologies,
-            conducting research, and building practical
-            AI-driven solutions. My goal is to grow as a
-            Data Scientist and contribute to impactful
-            research and real-world applications.
-        </p>
-    </div>
-</section>
-
-<section id="skills" class="section">
-    <h2>Technical Skills</h2>
-    <div class="skill-grid">
-        <div class="skill">Python</div>
-        <div class="skill">Machine Learning</div>
-        <div class="skill">Deep Learning</div>
-        <div class="skill">Computer Vision</div>
-        <div class="skill">TensorFlow</div>
-        <div class="skill">Keras</div>
-        <div class="skill">OpenCV</div>
-        <div class="skill">Git & GitHub</div>
-    </div>
-</section>
-
-<section id="projects" class="section">
-    <h2>My Featured Projects</h2>
-
-<div class="project-card">
-    <img src="assets/Tomato.png" class="project-image" alt="Tomato Leaf Disease Classification">
-
-    <div class="project-info">
-        <span class="research-badge">Published Research | IEEE CSDE 2026</span>
-
-        <h3>01. Tomato Leaf Disease Classification</h3>
-
-        <p>
-            Leakage-Controlled Tomato Leaf Disease Classification
-            Using Attention-Guided CNN and GCN Feature Fusion.
-        </p>
-
-        <div class="tech-list">
-            <span>Python</span>
-            <span>CNN</span>
-            <span>GCN</span>
-            <span>Deep Learning</span>
-            <span>Computer Vision</span>
-        </div>
-
-        <a href="https://github.com/khadijaakteroishi-pixel/Tomato-Leaf-Disease-Classification"
-           target="_blank">View Research & Code →</a>
-    </div>
-</div>
-
-
-        <div class="project-card">
-            <div class="project-info">
-                <h3>02. Fixora AI</h3>
-                <p>An AI-powered website project designed to provide intelligent solutions.</p>
-                <div class="tech-list">
-                    <span>AI</span>
-                    <span>Web Development</span>
+            <div class="hero-image-wrapper">
+                <!-- তোমার প্রোফাইল ছবি assets ফোল্ডারে profile.jpg নামে রাখো -->
+                <div class="hero-avatar">
+                    <img src="assets/profile.jpg" alt="Khadija Akter Oishi"
+                         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="avatar-fallback">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
                 </div>
             </div>
         </div>
+    </section>
 
-        <div class="project-card">
-            <div class="project-info">
-                <h3>03. Brain Tumor Segmentation & Classification</h3>
-                <p>Brain MRI analysis using image enhancement, segmentation and deep learning.</p>
-                <div class="tech-list">
-                    <span>Python</span>
-                    <span>MedSAM2</span>
-                    <span>U-Net</span>
-                    <span>ViT</span>
-                    <span>GCN</span>
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-heading">
+                <p class="section-subtitle">Who I Am</p>
+                <h2>About Me</h2>
+                <p class="heading-lead">A passionate researcher and developer bridging AI, computer vision, and web engineering.</p>
+            </div>
+
+            <div class="about-layout">
+                <div class="about-text">
+                    <p>
+                        I'm <strong>Khadija Akter Oishi</strong>, a Computer Science &amp; Engineering student at
+                        <strong>East West University, Dhaka</strong>, with a strong interest in Data Science,
+                        Artificial Intelligence, and Machine Learning.
+                    </p>
+                    <p>
+                        My work focuses on developing intelligent solutions using Machine Learning, Deep Learning,
+                        and Computer Vision. I have hands-on experience in image classification, medical image
+                        analysis, and research-oriented projects.
+                    </p>
+                    <p>
+                        My published work on <strong>Tomato Leaf Disease Classification (CSDE 2026)</strong>
+                        explores attention-guided CNN and GCN feature fusion to deliver reliable, leakage-controlled
+                        classification results.
+                    </p>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h3>8+</h3>
+                        <p>Projects Built</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>1</h3>
+                        <p>Published Paper</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>15+</h3>
+                        <p>Tools &amp; Frameworks</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>AI / ML</h3>
+                        <p>Core Focus</p>
+                    </div>
                 </div>
             </div>
         </div>
+    </section>
 
-        <div class="project-card">
-            <div class="project-info">
-                <h3>04. GreenEdge</h3>
-                <p>A technology-focused project exploring intelligent and sustainable solutions.</p>
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="section section-alt">
+        <div class="container">
+            <div class="section-heading">
+                <p class="section-subtitle">What I Know</p>
+                <h2>My Skills</h2>
+                <p class="heading-lead">A blend of AI/ML research, computer vision, and web development technologies.</p>
             </div>
-        </div>
 
-        <div class="project-card">
-            <div class="project-info">
-                <h3>05. Fruit Freshness Classification</h3>
-                <p>Classification of fresh and rotten fruits using deep learning and transfer learning.</p>
-                <div class="tech-list">
-                    <span>Python</span>
-                    <span>CNN</span>
-                    <span>Transfer Learning</span>
-                    <span>Attention</span>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <span class="skill-icon"><i class="fa-brands fa-python"></i></span>
+                    <h4>Python</h4>
+                    <span class="skill-tag">Language</span>
                 </div>
-                <a href="https://github.com/khadijaakteroishi-pixel/Fruit-Freshness-Classification" target="_blank">View Project →</a>
+                <div class="skill-card">
+                    <span class="skill-icon"><i class="fa-solid fa-robot"></i></span>
+                    <h4>Machine Learning</h4>
+                    <span class="skill-tag">AI / ML</span>
+                </div>
+                <div class="skill-card">
+                    <span class="skill-icon"><i class="fa-solid fa-brain"></i></span>
+                    <h4>Deep Learning</h4>
+                    <span class="skill-tag">AI / ML</span>
+                </div>
+                <div class="skill-card">
+                    <span class="skill-icon"><i class="fa-solid fa-eye"></i></span>
+                    <h4>Computer Vision</h4>
+                    <span class="skill-tag">Vision</span>
+                </div>
+                <div class="skill-card">
+                    <span class="skill-icon"><i class="fa-solid fa-layer-group"></i></span>
+                    <h4>TensorFlow &amp; Keras</h4>
+                    <span class="skill-tag">Frameworks</span>
+                </div>
+                <div class="skill-card">
+                    <span class="skill-icon"><i class="fa-solid fa-camera"></i></span>
+                    <h4>OpenCV</h4>
+                    <span class="skill-tag">Image Processing</span>
+                </div>
+                <div class="skill-card">
+                    <span class="skill-icon"><i class="fa-solid fa-diagram-project"></i></span>
+                    <h4>CNN &amp; GCN</h4>
+                    <span class="skill-tag">Architectures</span>
+                </div>
+                <div class="skill-card">
+                    <span class="skill-icon"><i class="fa-solid fa-hospital"></i></span>
+                    <h4>Medical Image Analysis</h4>
+                    <span class="skill-tag">Research</span>
+                </div>
+                <div class="skill-card">
+                    <span class="skill-icon"><i class="fa-brands fa-react"></i></span>
+                    <h4>React.js &amp; Next.js</h4>
+                    <span class="skill-tag">Frontend</span>
+                </div>
+                <div class="skill-card">
+                    <span class="skill-icon"><i class="fa-brands fa-js"></i></span>
+                    <h4>HTML5 / CSS3 / JS</h4>
+                    <span class="skill-tag">Web</span>
+                </div>
+                <div class="skill-card">
+                    <span class="skill-icon"><i class="fa-solid fa-database"></i></span>
+                    <h4>SQLite</h4>
+                    <span class="skill-tag">Database</span>
+                </div>
+                <div class="skill-card">
+                    <span class="skill-icon"><i class="fa-brands fa-docker"></i></span>
+                    <h4>Docker &amp; Git</h4>
+                    <span class="skill-tag">DevOps / Tools</span>
+                </div>
+                <div class="skill-card">
+                    <span class="skill-icon"><i class="fa-solid fa-laptop-code"></i></span>
+                    <h4>Colab &amp; Jupyter</h4>
+                    <span class="skill-tag">Research Tools</span>
+                </div>
+                <div class="skill-card">
+                    <span class="skill-icon"><i class="fa-solid fa-shield-halved"></i></span>
+                    <h4>PKI Fundamentals</h4>
+                    <span class="skill-tag">Security</span>
+                </div>
             </div>
         </div>
+    </section>
 
-        <div class="project-card">
-            <div class="project-info">
-                <h3>06. Heart Disease Prediction</h3>
-                <p>A machine learning project for heart disease prediction.</p>
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="section">
+        <div class="container">
+            <div class="section-heading">
+                <p class="section-subtitle">What I've Built</p>
+                <h2>My Projects</h2>
+                <p class="heading-lead">Research studies and applications spanning AI/ML, computer vision, and web development.</p>
+            </div>
+
+            <div class="projects-grid">
+
+                <!-- 01 -->
+                <article class="project-card">
+                    <div class="project-media">
+                        <img src="assets/Tomato.png" alt="Tomato Leaf Disease Classification">
+                    </div>
+                    <div class="project-body">
+                        <span class="project-badge badge-gold">🏆 Published Research · CSDE 2026</span>
+                        <h3>Tomato Leaf Disease Classification</h3>
+                        <p>
+                            Leakage-Controlled Tomato Leaf Disease Classification using Attention-Guided CNN
+                            and GCN Feature Fusion.
+                        </p>
+                        <div class="tech-list">
+                            <span>Python</span>
+                            <span>CNN</span>
+                            <span>GCN</span>
+                            <span>Deep Learning</span>
+                            <span>Computer Vision</span>
+                        </div>
+                        <a class="project-link"
+                           href="https://github.com/khadijaakteroishi-pixel/Tomato-Leaf-Disease-Classification"
+                           target="_blank" rel="noopener noreferrer">
+                            View on GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- 02 -->
+                <article class="project-card">
+                    <div class="project-media">
+                        <img src="assets/Fixora.png" alt="Fixora AI Logo">
+                    </div>
+                    <div class="project-body">
+                        <span class="project-badge badge-blue">🤖 AI-Powered Web Project</span>
+                        <h3>Fixora AI – Smart Organization Management</h3>
+                        <p>
+                            A smart organization management platform designed to simplify workflows,
+                            streamline activities, and improve efficiency through intelligent digital solutions.
+                        </p>
+                        <div class="tech-list">
+                            <span>Artificial Intelligence</span>
+                            <span>Smart Management</span>
+                            <span>Web Development</span>
+                        </div>
+                        <a class="project-link"
+                           href="https://github.com/khadijaakteroishi-pixel/Fixora-AI"
+                           target="_blank" rel="noopener noreferrer">
+                            View on GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- 03 -->
+                <article class="project-card">
+                    <div class="project-body">
+                        <div class="project-emoji">🧠</div>
+                        <h3>Brain Tumor MRI Analysis</h3>
+                        <p>
+                            Brain MRI analysis using image enhancement, segmentation, and deep learning-based
+                            classification.
+                        </p>
+                        <div class="tech-list">
+                            <span>Python</span>
+                            <span>MedSAM2</span>
+                            <span>Attention U-Net</span>
+                            <span>ViT</span>
+                            <span>GCN</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 04 -->
+                <article class="project-card">
+                    <div class="project-body">
+                        <div class="project-emoji">🍎</div>
+                        <h3>Fruit Freshness Classification</h3>
+                        <p>
+                            Classification of fresh and rotten fruits using deep learning, attention mechanisms,
+                            and transfer learning models.
+                        </p>
+                        <div class="tech-list">
+                            <span>Python</span>
+                            <span>CNN</span>
+                            <span>Transfer Learning</span>
+                            <span>Attention</span>
+                        </div>
+                        <a class="project-link"
+                           href="https://github.com/khadijaakteroishi-pixel/Fruit-Freshness-Classification"
+                           target="_blank" rel="noopener noreferrer">
+                            View on GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- 05 -->
+                <article class="project-card">
+                    <div class="project-body">
+                        <div class="project-emoji">🌿</div>
+                        <h3>GreenEdge</h3>
+                        <p>
+                            A technology-focused project exploring intelligent and sustainable digital solutions.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- 06 -->
+                <article class="project-card">
+                    <div class="project-body">
+                        <div class="project-emoji">❤️</div>
+                        <h3>Heart Disease Prediction</h3>
+                        <p>
+                            A machine learning project focused on predicting heart disease using data analysis
+                            and classification techniques.
+                        </p>
+                        <div class="tech-list">
+                            <span>Python</span>
+                            <span>Machine Learning</span>
+                            <span>Data Analysis</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 07 -->
+                <article class="project-card">
+                    <div class="project-body">
+                        <div class="project-emoji">🎨</div>
+                        <h3>K-Means Image Segmentation</h3>
+                        <p>
+                            Image segmentation using K-Means clustering to group pixels based on visual similarity.
+                        </p>
+                        <div class="tech-list">
+                            <span>Python</span>
+                            <span>OpenCV</span>
+                            <span>Clustering</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 08 -->
+                <article class="project-card">
+                    <div class="project-body">
+                        <div class="project-emoji">🚀</div>
+                        <h3>Sadesh Arina</h3>
+                        <p>Project details coming soon.</p>
+                    </div>
+                </article>
+
             </div>
         </div>
+    </section>
 
-        <div class="project-card">
-            <div class="project-info">
-                <h3>07. K-Means Image Segmentation</h3>
-                <p>Image segmentation using K-Means clustering.</p>
+    <!-- RESEARCH SECTION -->
+    <section id="research" class="section section-alt">
+        <div class="container">
+            <div class="section-heading">
+                <p class="section-subtitle">Exploring New Ideas</p>
+                <h2>Research Interests</h2>
+            </div>
+
+            <div class="highlight-card">
+                <div class="highlight-icon">🔬</div>
+                <div>
+                    <h3>Brain Tumor MRI &amp; Medical Image Analysis</h3>
+                    <p>
+                        My research focuses on medical image processing, automated brain tumor segmentation,
+                        and deep learning-based classification using modern hybrid architectures.
+                    </p>
+                    <div class="tech-list">
+                        <span>MedSAM2</span>
+                        <span>Attention U-Net</span>
+                        <span>Vision Transformer</span>
+                        <span>GCN</span>
+                        <span>Medical Image Analysis</span>
+                    </div>
+                </div>
             </div>
         </div>
+    </section>
 
-        <div class="project-card">
-            <div class="project-info">
-                <h3>08. Sadesh Arina</h3>
-                <p>Project details coming soon.</p>
+    <!-- EDUCATION SECTION -->
+    <section id="education" class="section">
+        <div class="container">
+            <div class="section-heading">
+                <p class="section-subtitle">My Journey</p>
+                <h2>Education</h2>
+                <p class="heading-lead">Building a strong foundation in computer science and engineering.</p>
+            </div>
+
+            <div class="highlight-card">
+                <div class="highlight-icon">🎓</div>
+                <div>
+                    <h3>B.Sc. in Computer Science &amp; Engineering</h3>
+                    <p class="edu-univ">East West University, Dhaka, Bangladesh</p>
+                    <p>
+                        Focusing on Data Science, Machine Learning, Deep Learning, Computer Vision,
+                        and practical software engineering.
+                    </p>
+                </div>
             </div>
         </div>
+    </section>
 
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section section-alt">
+        <div class="container">
+            <div class="section-heading">
+                <p class="section-subtitle">Let's Connect</p>
+                <h2>Get In Touch</h2>
+                <p class="heading-lead">
+                    I'm open to research collaborations, internships, and exciting AI/ML projects.
+                    Feel free to reach out!
+                </p>
+            </div>
+
+            <div class="contact-grid">
+                <a class="contact-card" href="https://github.com/khadijaakteroishi-pixel"
+                   target="_blank" rel="noopener noreferrer">
+                    <i class="fa-brands fa-github"></i>
+                    <h4>GitHub</h4>
+                    <p>khadijaakteroishi-pixel</p>
+                </a>
+
+                <div class="contact-card">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <h4>Location</h4>
+                    <p>Dhaka, Bangladesh</p>
+                </div>
+
+                <!-- তোমার Email দিতে চাইলে নিচের অংশটুকু uncomment করে বসিয়ে দাও
+                <a class="contact-card" href="mailto:your-email@gmail.com">
+                    <i class="fa-solid fa-envelope"></i>
+                    <h4>Email</h4>
+                    <p>your-email@gmail.com</p>
+                </a>
+                -->
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <p>© 2026 Khadija Akter Oishi &nbsp;·&nbsp; Designed with ❤️ &nbsp;·&nbsp; Dhaka, Bangladesh</p>
     </div>
-</section>
-
-<section id="research" class="section">
-    <h2>Research Interests</h2>
-    <div class="research-card">
-        <h3>Brain Tumor MRI Analysis</h3>
-        <p>
-            Medical Image Processing | MedSAM2 |
-            Attention U-Net | Vision Transformer | GCN
-        </p>
-    </div>
-</section>
-
-<section id="contact" class="section">
-    <h2>Contact Me</h2>
-    <p>Let's connect and collaborate!</p>
-    <div class="contact-links">
-        <a href="https://github.com/khadijaakteroishi-pixel" target="_blank">GitHub</a>
-    </div>
-</section>
-
-<footer>
-    <p>© 2026 Khadija Akter Oishi</p>
 </footer>
 
-<script src="script.js"></script>
 </body>
 </html>
