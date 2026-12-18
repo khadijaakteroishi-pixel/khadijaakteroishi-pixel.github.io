@@ -330,12 +330,14 @@ body {
 ========================= */
 
 .skills-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 18px;
 }
 
 .skill-card {
+    width: 170px;
     background: var(--background);
     border: 1px solid var(--border);
     border-radius: var(--radius);
@@ -345,8 +347,8 @@ body {
 }
 
 .skill-card:hover {
-    background: var(--blue-light);
-    border-color: #a9c3e1;
+    background: #ffffff;
+    border-color: #cbd5e1;
     transform: translateY(-4px);
     box-shadow: var(--shadow);
 }
@@ -366,8 +368,7 @@ body {
 }
 
 .skill-card:hover .skill-icon {
-    background: var(--blue);
-    color: #fff;
+    transform: scale(1.1);
 }
 
 .skill-card h4 {
@@ -386,6 +387,26 @@ body {
     padding: 2px 10px;
     border-radius: 999px;
 }
+
+/* Individual Brand & Category Colors */
+.skill-card:nth-child(1) .skill-icon  { color: #3776ab; background: #eef5fb; } /* Python */
+.skill-card:nth-child(2) .skill-icon  { color: #6366f1; background: #eef2ff; } /* Machine Learning */
+.skill-card:nth-child(3) .skill-icon  { color: #e11d48; background: #fff1f2; } /* Deep Learning */
+.skill-card:nth-child(4) .skill-icon  { color: #0891b2; background: #ecfeff; } /* Computer Vision */
+.skill-card:nth-child(5) .skill-icon  { color: #ea580c; background: #fff7ed; } /* TensorFlow & Keras */
+.skill-card:nth-child(6) .skill-icon  { color: #16a34a; background: #f0fdf4; } /* OpenCV */
+.skill-card:nth-child(7) .skill-icon  { color: #7c3aed; background: #f5f3ff; } /* CNN & GCN */
+.skill-card:nth-child(8) .skill-icon  { color: #dc2626; background: #fef2f2; } /* Medical Image Analysis */
+.skill-card:nth-child(9) .skill-icon  { color: #0284c7; background: #e0f2fe; } /* React.js & Next.js */
+.skill-card:nth-child(10) .skill-icon { color: #d97706; background: #fffbeb; } /* HTML5 / CSS3 / JS */
+.skill-card:nth-child(11) .skill-icon { color: #0369a1; background: #f0f9ff; } /* SQLite */
+.skill-card:nth-child(12) .skill-icon { color: #2496ed; background: #eff8ff; } /* Docker & Git */
+.skill-card:nth-child(13) .skill-icon { color: #f59e0b; background: #fefce8; } /* Colab & Jupyter */
+.skill-card:nth-child(14) .skill-icon { color: #059669; background: #ecfdf5; } /* PKI Fundamentals */
+.skill-card:nth-child(15) .skill-icon { color: #ca8a04; background: #fefce8; } /* Power BI */
+.skill-card:nth-child(16) .skill-icon { color: #1d4ed8; background: #eff6ff; } /* NumPy & Pandas */
+.skill-card:nth-child(17) .skill-icon { color: #ea580c; background: #fff7ed; } /* Scikit-Learn */
+.skill-card:nth-child(18) .skill-icon { color: #0e7490; background: #ecfeff; } /* MySQL */
 
 /* =========================
    PROJECTS
