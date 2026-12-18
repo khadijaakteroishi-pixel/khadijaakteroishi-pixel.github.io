@@ -113,13 +113,13 @@ section[id] {
 }
 
 /* =========================
-   HERO
+   HERO (DEEP PROFESSIONAL BLUE)
 ========================= */
 
 .hero {
     padding: 82px 0 76px;
-    background: linear-gradient(120deg, #e2ecf8, #f7faff, #e8f0fa);
-    border-bottom: 1px solid var(--border);
+    background: linear-gradient(135deg, #0f2b4a 0%, #173a64 55%, #1e4d82 100%);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
 }
 
 .hero-grid {
@@ -131,9 +131,9 @@ section[id] {
 
 .hero-greeting {
     display: inline-block;
-    color: var(--blue);
-    background: var(--white);
-    border: 1px solid var(--border);
+    color: #dbeafe;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.25);
     padding: 6px 14px;
     border-radius: 999px;
     font-size: 13px;
@@ -142,7 +142,7 @@ section[id] {
 }
 
 .hero-content h1 {
-    color: var(--heading);
+    color: #ffffff;
     font-size: clamp(36px, 5vw, 56px);
     line-height: 1.18;
     margin-bottom: 10px;
@@ -150,7 +150,7 @@ section[id] {
 }
 
 .hero-role {
-    color: var(--blue);
+    color: #93c5fd;
     font-size: 19px;
     font-weight: 700;
     margin-bottom: 16px;
@@ -158,7 +158,7 @@ section[id] {
 
 .hero-description {
     max-width: 580px;
-    color: var(--text);
+    color: #cbd9ea;
     font-size: 16px;
     margin-bottom: 26px;
 }
@@ -179,25 +179,25 @@ section[id] {
 }
 
 .btn-primary {
-    background: var(--blue);
-    color: #fff;
+    background: #3b82f6;
+    color: #ffffff;
 }
 
 .btn-primary:hover {
-    background: var(--blue-dark);
+    background: #2563eb;
     transform: translateY(-3px);
-    box-shadow: var(--shadow);
+    box-shadow: 0 10px 24px rgba(15, 43, 74, 0.35);
 }
 
 .btn-outline {
     background: transparent;
-    color: var(--blue);
-    border: 1.5px solid var(--blue);
+    color: #ffffff;
+    border: 1.5px solid rgba(255, 255, 255, 0.65);
 }
 
 .btn-outline:hover {
-    background: var(--blue);
-    color: #fff;
+    background: #ffffff;
+    color: #0f2b4a;
 }
 
 .hero-image-wrapper {
@@ -210,9 +210,9 @@ section[id] {
     height: 270px;
     border-radius: 50%;
     overflow: hidden;
-    border: 6px solid var(--white);
-    box-shadow: var(--shadow);
-    background: var(--blue-soft);
+    border: 6px solid rgba(255, 255, 255, 0.28);
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.25);
+    background: rgba(255, 255, 255, 0.12);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -231,7 +231,7 @@ section[id] {
     align-items: center;
     justify-content: center;
     font-size: 72px;
-    color: var(--blue);
+    color: #dbeafe;
 }
 
 /* =========================
