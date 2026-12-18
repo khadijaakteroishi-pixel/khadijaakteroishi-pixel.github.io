@@ -746,3 +746,30 @@ body {
 .project-thumb.logo-thumb img {
     object-fit: contain;
 }
+/* Custom Icon-Logo Box for SecureLab PKI */
+.pki-logo-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    background: linear-gradient(135deg, #0f172a, #1d4ed8);
+    color: #ffffff;
+    border: none;
+    box-shadow: 0 6px 16px rgba(29, 78, 216, 0.22);
+}
+
+.pki-logo-box i {
+    font-size: 28px;
+}
+
+.pki-logo-box span {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.badge-pki {
+    color: #065f46;
+    background: #d1fae5;
+}
