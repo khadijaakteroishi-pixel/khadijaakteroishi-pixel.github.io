@@ -435,25 +435,75 @@ body {
     box-shadow: 0 14px 32px rgba(35, 75, 125, 0.11);
 }
 
-.project-media {
-    width: 100%;
-    height: 205px;
-    background: #eef4fb;
-    overflow: hidden;
-    border-bottom: 1px solid var(--border);
-}
-
-.project-media img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-}
-
 .project-body {
     padding: 24px;
     display: flex;
     flex-direction: column;
     flex: 1;
+}
+
+/* Compact Side Thumbnail for Project Cards */
+.project-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 14px;
+}
+
+.project-header h3 {
+    margin-bottom: 0;
+}
+
+.project-header .project-badge {
+    margin-bottom: 6px;
+}
+
+.project-thumb {
+    width: 78px;
+    height: 78px;
+    border-radius: 12px;
+    overflow: hidden;
+    flex-shrink: 0;
+    border: 1px solid var(--border);
+    background: #eef4fb;
+}
+
+.project-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.project-thumb.logo-thumb {
+    background: #ffffff;
+    padding: 8px;
+}
+
+.project-thumb.logo-thumb img {
+    object-fit: contain;
+}
+
+/* Custom Icon-Logo Box for SecureLab PKI */
+.pki-logo-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    background: linear-gradient(135deg, #0f172a, #1d4ed8);
+    color: #ffffff;
+    border: none;
+    box-shadow: 0 6px 16px rgba(29, 78, 216, 0.22);
+}
+
+.pki-logo-box i {
+    font-size: 28px;
+}
+
+.pki-logo-box span {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
 }
 
 .project-emoji {
@@ -462,6 +512,7 @@ body {
 }
 
 .project-badge {
+    display: inline-block;
     align-self: flex-start;
     font-size: 11px;
     font-weight: 800;
@@ -478,6 +529,11 @@ body {
 .badge-blue {
     color: var(--blue-dark);
     background: var(--blue-light);
+}
+
+.badge-pki {
+    color: #065f46;
+    background: #d1fae5;
 }
 
 .project-body h3 {
@@ -705,71 +761,4 @@ body {
     .highlight-card {
         padding: 24px;
     }
-}
-/* Compact Side Thumbnail for Project Cards */
-.project-header {
-    display: flex;
-    align-items: center;
-    gap: 16px;
-    margin-bottom: 14px;
-}
-
-.project-header h3 {
-    margin-bottom: 0;
-}
-
-.project-header .project-badge {
-    margin-bottom: 6px;
-}
-
-.project-thumb {
-    width: 78px;
-    height: 78px;
-    border-radius: 12px;
-    overflow: hidden;
-    flex-shrink: 0;
-    border: 1px solid var(--border);
-    background: #eef4fb;
-}
-
-.project-thumb img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-}
-
-.project-thumb.logo-thumb {
-    background: #ffffff;
-    padding: 8px;
-}
-
-.project-thumb.logo-thumb img {
-    object-fit: contain;
-}
-/* Custom Icon-Logo Box for SecureLab PKI */
-.pki-logo-box {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 3px;
-    background: linear-gradient(135deg, #0f172a, #1d4ed8);
-    color: #ffffff;
-    border: none;
-    box-shadow: 0 6px 16px rgba(29, 78, 216, 0.22);
-}
-
-.pki-logo-box i {
-    font-size: 28px;
-}
-
-.pki-logo-box span {
-    font-size: 11px;
-    font-weight: 800;
-    letter-spacing: 1.5px;
-}
-
-.badge-pki {
-    color: #065f46;
-    background: #d1fae5;
 }
