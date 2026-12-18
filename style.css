@@ -969,3 +969,30 @@ section[id] {
         padding: 24px;
     }
 }
+/* Custom Icon-Logo Box for Fruit Freshness Classification */
+.fruit-logo-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    background: linear-gradient(135deg, #be123c, #f97316);
+    color: #ffffff;
+    border: none;
+    box-shadow: 0 6px 16px rgba(225, 29, 72, 0.22);
+}
+
+.fruit-logo-box i {
+    font-size: 26px;
+}
+
+.fruit-logo-box span {
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.8px;
+}
+
+.badge-fruit {
+    color: #9f1239;
+    background: #ffe4e6;
+}
