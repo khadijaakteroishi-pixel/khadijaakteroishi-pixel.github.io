@@ -1094,4 +1094,23 @@ section[id] {
         width: 250px !important;
         height: 250px !important;
     }
+}/* FINAL PROFILE IMAGE FIX */
+
+.hero-avatar {
+    width: 320px !important;
+    height: 320px !important;
+    border-radius: 50%;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-avatar img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+    object-position: center !important;
+    transform: none !important;
+    display: block;
 }
