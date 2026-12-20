@@ -1240,3 +1240,60 @@ section[id] {
         transition-duration: 0.01ms !important;
     }
 }
+
+/* ADDITIONAL PROJECT LOGOS */
+
+.ecommerce-logo-box,
+.brain-logo-box,
+.kmeans-logo-box,
+.swadesh-logo-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    color: white;
+    border: none;
+}
+
+.ecommerce-logo-box {
+    background: linear-gradient(135deg, #123b68, #3987d5);
+}
+
+.brain-logo-box {
+    background: linear-gradient(135deg, #312e81, #818cf8);
+}
+
+.kmeans-logo-box {
+    background: linear-gradient(135deg, #7c3aed, #c084fc);
+}
+
+.swadesh-logo-box {
+    background: linear-gradient(135deg, #0f766e, #2dd4bf);
+}
+
+.ecommerce-logo-box i,
+.brain-logo-box i,
+.kmeans-logo-box i,
+.swadesh-logo-box i {
+    font-size: 26px;
+}
+
+.ecommerce-logo-box span,
+.brain-logo-box span,
+.kmeans-logo-box span,
+.swadesh-logo-box span {
+    font-size: 8px;
+    font-weight: 800;
+    letter-spacing: .7px;
+}
+
+.badge-kmeans {
+    color: #6b21a8;
+    background: #f3e8ff;
+}
+
+.badge-swadesh {
+    color: #0f766e;
+    background: #ccfbf1;
+}
