@@ -1114,3 +1114,6 @@ section[id] {
     transform: none !important;
     display: block;
 }
+.hero-avatar {
+    background: #ffffff !important;
+}
