@@ -1117,3 +1117,12 @@ section[id] {
 .hero-avatar {
     background: #ffffff !important;
 }
+.hero-avatar {
+    background-color: #ffffff !important;
+    border-radius: 50% !important;
+    overflow: hidden;
+}
+
+.hero-avatar img {
+    background-color: #ffffff !important;
+}
