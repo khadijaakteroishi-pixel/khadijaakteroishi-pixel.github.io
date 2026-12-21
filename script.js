@@ -31,3 +31,26 @@ const updateActiveLink = () => {
 
 window.addEventListener('scroll', updateActiveLink);
 window.addEventListener('load', updateActiveLink);
+
+// Scroll-triggered reveal animation for Contact section
+const contactSection = document.querySelector('#contact');
+
+if (contactSection) {
+    contactSection.classList.add('contact-animate');
+
+    if ('IntersectionObserver' in window) {
+        const contactObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.15 });
+
+        contactObserver.observe(contactSection);
+    } else {
+        // Fallback for older browsers
+        contactSection.classList.add('is-visible');
+    }
+}
