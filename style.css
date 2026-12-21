@@ -1532,3 +1532,168 @@ section[id] {
         animation: none !important;
     }
 }
+/* =========================================
+   HERO PREMIUM UPGRADE: NEURAL CANVAS,
+   TYPING ROLE, SHIMMER & SCROLL CUE
+========================================= */
+
+.hero-grid {
+    z-index: 2;
+}
+
+/* Interactive AI particle canvas */
+.hero-particles {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: none;
+}
+
+/* Subtle light shimmer across the hero name */
+.hero-content h1 {
+    background: linear-gradient(
+        115deg,
+        #ffffff 0%,
+        #ffffff 36%,
+        #a8d4ff 50%,
+        #ffffff 64%,
+        #ffffff 100%
+    );
+    background-size: 260% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: heroFadeUp 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.20s forwards,
+               heroNameShimmer 7.5s linear 1.2s infinite;
+}
+
+@keyframes heroNameShimmer {
+    0%   { background-position: 200% center; }
+    100% { background-position: -60% center; }
+}
+
+/* Gentle waving hand */
+.hero-wave {
+    display: inline-block;
+    transform-origin: 70% 70%;
+    animation: heroWave 2.6s ease-in-out 0.9s infinite;
+}
+
+@keyframes heroWave {
+    0%, 60%, 100% { transform: rotate(0deg); }
+    10% { transform: rotate(14deg); }
+    20% { transform: rotate(-8deg); }
+    30% { transform: rotate(12deg); }
+    40% { transform: rotate(-4deg); }
+    50% { transform: rotate(6deg); }
+}
+
+/* Prevent layout jump while typing role text */
+.hero-role {
+    min-height: 1.8em;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.typing-cursor {
+    display: inline-block;
+    width: 2.5px;
+    height: 1.05em;
+    margin-left: 4px;
+    background: #9bc9ff;
+    border-radius: 2px;
+    vertical-align: middle;
+    animation: cursorBlink 0.9s steps(1) infinite;
+}
+
+@keyframes cursorBlink {
+    0%, 49% { opacity: 1; }
+    50%, 100% { opacity: 0; }
+}
+
+@media (max-width: 860px) {
+    .hero-role {
+        justify-content: center;
+    }
+}
+
+/* Minimal scroll-down indicator */
+.hero-scroll-indicator {
+    position: absolute;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+    color: rgba(219, 234, 254, 0.78);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.hero-scroll-indicator:hover {
+    color: #ffffff;
+    transform: translateX(-50%) translateY(2px);
+}
+
+.scroll-mouse {
+    width: 22px;
+    height: 34px;
+    border: 1.8px solid rgba(191, 219, 254, 0.65);
+    border-radius: 14px;
+    position: relative;
+}
+
+.scroll-mouse::before {
+    content: "";
+    position: absolute;
+    top: 6px;
+    left: 50%;
+    width: 3px;
+    height: 7px;
+    border-radius: 2px;
+    background: #9bc9ff;
+    transform: translateX(-50%);
+    animation: scrollWheel 1.8s ease-in-out infinite;
+}
+
+@keyframes scrollWheel {
+    0%   { opacity: 0; transform: translate(-50%, 0); }
+    30%  { opacity: 1; }
+    80%  { opacity: 0; transform: translate(-50%, 11px); }
+    100% { opacity: 0; transform: translate(-50%, 11px); }
+}
+
+@media (max-width: 650px), (max-height: 620px) {
+    .hero-scroll-indicator {
+        display: none;
+    }
+}
+
+/* Reduced motion accessibility */
+@media (prefers-reduced-motion: reduce) {
+    .hero-content h1 {
+        background: none !important;
+        -webkit-text-fill-color: #ffffff !important;
+        animation: none !important;
+    }
+
+    .hero-wave,
+    .typing-cursor,
+    .scroll-mouse::before {
+        animation: none !important;
+    }
+
+    .hero-particles {
+        display: none;
+    }
+}
